@@ -1,0 +1,1 @@
+![Jan 2014 Wind Data (corrected for hub height)](https://github.com/doublerob7/Wind-Turbine-Design/blob/master/output/HW1/Jan2014_WindData_corrected.png)
