@@ -3,7 +3,7 @@ Welcome to the Wind-Turbine-Design wiki!
 ## Description
 This repo contains the converted Python 3 code developed (in Python 2.7) for ME 4470 Wind and Ocean Energy, taught Fall 2015. The code handles the design and analysis of a wind turbine plant through several intermediary steps starting with wind and airfoil data.
 
-[###Step 1 - Reading and formatting raw wind data](https://github.com/doublerob7/Wind-Turbine-Design/wiki/Step-1---Reading-and-formatting-raw-wind-data)
+###[Step 1 - Reading and formatting raw wind data](https://github.com/doublerob7/Wind-Turbine-Design/wiki/Step-1---Reading-and-formatting-raw-wind-data)
 Real, logged wind data recorded at Laramie Regional Airport is read and formatted for use.
 ###Step 2 - Statistical analysis of wind data
 Wind data is analyzed over specific intervals to characterize wind conditions at site. Probability Density Functions are calculated to determine mean wind speed and variance. Weibull and Rayleigh distributions are fit to the data.
