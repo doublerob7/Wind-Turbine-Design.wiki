@@ -5,9 +5,9 @@ This repo contains the converted Python 3 code developed (in Python 2.7) for ME 
 
 ###[Step 1 - Reading and formatting raw wind data](https://github.com/doublerob7/Wind-Turbine-Design/wiki/Step-1---Reading-and-formatting-raw-wind-data)
 Real, logged wind data recorded at Laramie Regional Airport is read and formatted for use.
-###Step 2 - Statistical analysis of wind data
+###[Step 2 - Statistical analysis of wind data](https://github.com/doublerob7/Wind-Turbine-Design/wiki/Step-2---Statistical-analysis-of-wind-data)
 Wind data is analyzed over specific intervals to characterize wind conditions at site. Probability Density Functions are calculated to determine mean wind speed and variance. Weibull and Rayleigh distributions are fit to the data.
-###Step 3 - Blade Element Momentum Analysis
+###[Step 3 - Blade Element Momentum Analysis](https://github.com/doublerob7/Wind-Turbine-Design/wiki/Step-3---Blade-Element-Momentum-Analysis)
 A wind turbine blade is simulated as a series of blade elements. Each element undergoes an aerodynamic load analysis based on incoming wind velocity and aerodynamic data for the section profile to determine the forces acting on the section. Turbine Thrust, Torque and Power are then calculated based on the blade forces from 3 blades.
 ###Step 4 - Blade Shear/Moment and Deformation
 The blades are treated as I-beams to utilize beam theory to determine shear forces, moments and deflections of the blades.
