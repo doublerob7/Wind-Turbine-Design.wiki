@@ -15,7 +15,7 @@ Wind data is analyzed over specific intervals to characterize wind conditions at
 
 A wind turbine blade is simulated as a series of blade elements. Each element undergoes an aerodynamic load analysis based on incoming wind velocity and aerodynamic data for the section profile to determine the forces acting on the section. Turbine Thrust, Torque and Power are then calculated based on the blade forces from 3 blades.
 
-### Step 4 - Blade Shear/Moment and Deformation
+### [Step 4 - Blade Shear/Moment and Deformation](https://github.com/doublerob7/Wind-Turbine-Design/wiki/Step-4---Blade-Shear-Moment-and-Deformation)
 
 The blades are treated as I-beams to utilize beam theory to determine shear forces, moments and deflections of the blades.
 
