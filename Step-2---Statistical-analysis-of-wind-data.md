@@ -23,26 +23,31 @@ We can start to see some differences in the above plots, but in order to say any
 Finally, fitting a mathematical distribution to the data will help us predict what we're expected to see in the future. Here two distributions are fitted to the monthly data compiled above: an exponential Weibull and a Rayleigh distribution.
 
 ![](https://github.com/doublerob7/Wind-Turbine-Design/blob/master/output/step2_histogram_jan.png)
-`Jan Weibull Parameters: 1.625 1.419 0.000 8.392
 
-Jan Rayleigh Parameters: 0.000 7.876`
+`Jan Weibull Parameters: 1.625 1.419 0.000 8.392`
+
+`Jan Rayleigh Parameters: 0.000 7.876`
 
 ![](https://github.com/doublerob7/Wind-Turbine-Design/blob/master/output/step2_histogram_apr.png)
-`Apr Weibull Parameters: 2.783 1.199 0.000 6.001
 
-Apr Rayleigh Parameters: 0.000 7.536`
+`Apr Weibull Parameters: 2.783 1.199 0.000 6.001`
+
+`Apr Rayleigh Parameters: 0.000 7.536`
 
 ![](https://github.com/doublerob7/Wind-Turbine-Design/blob/master/output/step2_histogram_jul.png)
-`Jul Weibull Parameters: 6.899 0.967 0.000 2.597
 
-Jul Rayleigh Parameters: 0.000 5.464`
+`Jul Weibull Parameters: 6.899 0.967 0.000 2.597`
+
+`Jul Rayleigh Parameters: 0.000 5.464`
 
 ![](https://github.com/doublerob7/Wind-Turbine-Design/blob/master/output/step2_histogram_oct.png)
-`Oct Weibull Parameters: 4.792 0.988 0.000 3.668
 
-Oct Rayleigh Parameters: 0.000 6.666`
+`Oct Weibull Parameters: 4.792 0.988 0.000 3.668`
+
+`Oct Rayleigh Parameters: 0.000 6.666`
 
 ![](https://github.com/doublerob7/Wind-Turbine-Design/blob/master/output/step2_histogram_all.png)
-`All Data Weibull Parameters: 4.944 0.924 0.000 3.509
 
-All Data Rayleigh Parameters: 0.000 6.991`
+`All Data Weibull Parameters: 4.944 0.924 0.000 3.509`
+
+`All Data Rayleigh Parameters: 0.000 6.991`
